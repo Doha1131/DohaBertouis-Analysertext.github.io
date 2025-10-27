@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analyseur de Texte Simplifié</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Analyse ton texte</h1>
+  <p>Écris un texte pour connaître le nombre de mots, caractères et phrases.</p>
+
+  <textarea id="text"></textarea><br>
+
+  <label><input type="checkbox" id="noSpaces"> Exclure les espaces</label>
+  <label><input type="checkbox" id="limit"> Limite de 50 mots</label>
+
+  <div class="info">
+    <div class="box">Caractères : <span id="chars">0</span></div>
+    <div class="box">Mots : <span id="words">0</span></div>
+    <div class="box">Phrases : <span id="sentences">0</span></div>
+    <div class="box">Moyenne mot : <span id="avg">0</span></div>
+    <div class="box">Lecture : <span id="time">0</span> min</div>
+  </div>
+
+  <p class="alert" id="warning"></p>
+  <p>Progression : <span id="progress">0</span>%</p>
+
+  <script src="min.js"></script>
+</body>
+</html>
